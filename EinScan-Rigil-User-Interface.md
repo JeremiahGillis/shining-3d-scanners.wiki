@@ -1,3 +1,5 @@
+This is the Rigil UI mostly based on software version 1.0.4-3.
+
 ## File List
 ![1](images/rigil_ui/file_list/1.webp)
 ![2](images/rigil_ui/file_list/2.webp)
