@@ -1,11 +1,13 @@
-## Product Page
-
 ## User Manual
 https://support.einscan.com/en/support/solutions/articles/60001607488-latest-user-manual-for-einscan-rigil
 
 ## Brochure
 
 https://www.shining3d.com/brochure-download-center
+
+## FAQ
+
+![Einscan Rigil FAQ 08012025](images/rigil_product_page/einscan_rigil_faq_08012025.webp)
 
 ## Website Product Page
 
