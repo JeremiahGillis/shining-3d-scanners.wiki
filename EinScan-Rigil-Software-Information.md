@@ -2,6 +2,12 @@
 
 ### 1.0.4-3
 
+### 1.0.6-3
+
+Release notes:
+- 09/18/2025
+- Fixed some bugs.
+
 ### 1.1.0-13
 
 Release notes:
@@ -9,12 +15,6 @@ Release notes:
 - Added USB storage mode, allowing access to generated mesh data on the device without the need for desktop software.
 - Fixed an occasional issue with incorrect texture mapping.
 - Resolved several other known issues affecting the user experience.
-
-### 1.0.6-3
-
-Release notes:
-- 09/18/2025
-- Fixed some bugs.
 
 ## EXScan Software Versions
 
