@@ -16,6 +16,14 @@ Release notes:
 - Fixed an occasional issue with incorrect texture mapping.
 - Resolved several other known issues affecting the user experience.
 
+### 1.1.1-7
+
+Release notes:
+- 11/12/2025
+- Added Turkish language support.
+- Fixed occasional crashes during infrared mode scanning.
+- Resolved other known issues affecting user experience.
+
 ## EXScan Software Versions
 
 ### 1.0.4.13
@@ -42,3 +50,15 @@ Release notes:
 - 09/30/2025
 - Optimize user experience.
 - Fix some issues.
+
+### 1.1.1.3
+
+Release notes:
+- 11/13/2025
+- Added Turkish language support.
+- Optimized the logic for connecting to wireless device hotspots, improving connection success rates.
+- Fixed display issues in the project list when importing projects.
+- Resolved occasional memory leaks in mesh encapsulation during infrared mode.
+- Fixed issues where scanning projects could become corrupted under certain special conditions.
+- Added real-time point cloud rendering zoom during scanning.
+- Resolved other known issues affecting user experience.
