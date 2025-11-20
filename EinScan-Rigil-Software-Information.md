@@ -24,6 +24,13 @@ Release notes:
 - Fixed occasional crashes during infrared mode scanning.
 - Resolved other known issues affecting user experience.
 
+### 1.1.2-7
+
+Release notes:
+- 11/19/2025
+- Corrected translations of some English and Turkish entries.
+- Fixed other known issues affecting user experience.
+
 ## EXScan Software Versions
 
 ### 1.0.4.13
@@ -62,3 +69,14 @@ Release notes:
 - Fixed issues where scanning projects could become corrupted under certain special conditions.
 - Added real-time point cloud rendering zoom during scanning.
 - Resolved other known issues affecting user experience.
+
+### 1.1.2.2
+
+Release notes:
+- 11/20/2025
+- Optimized the operation logic for generating point clouds during multi-project post-processing, resolving the issue of frequent prompts for point cloud generation.
+- Corrected translations for some English and Turkish terms.
+- Fixed the occasional failure of scan rollback in infrared mode.
+- Addressed memory leaks during post-processing of textured projects.
+- Resolved potential failures when reapplying textures after model simplification.
+- Fixed several other known issues affecting user experience.
