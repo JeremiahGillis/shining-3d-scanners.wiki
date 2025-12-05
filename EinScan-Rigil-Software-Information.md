@@ -31,6 +31,14 @@ Release notes:
 - Corrected translations of some English and Turkish entries.
 - Fixed other known issues affecting user experience.
 
+### 1.1.3-6
+
+Release notes:
+- 12/04/2025
+- Fixed an occasional issue where the model library failed to load.
+- Fixed an issue in global marker alignment mode where new markers could sometimes not be added.
+- Fixed various other known issues affecting user experience.
+
 ## EXScan Software Versions
 
 ### 1.0.4.13
@@ -80,3 +88,15 @@ Release notes:
 - Addressed memory leaks during post-processing of textured projects.
 - Resolved potential failures when reapplying textures after model simplification.
 - Fixed several other known issues affecting user experience.
+
+### 1.1.3.11
+
+Release notes:
+- 12/05/2025
+- Improved transfer speed and stability when importing projects from the device via USB cable.
+- Fixed a crash that occasionally occurred during continuation scans in laser-mode marker aligning.
+- Fixed an occasional unresponsiveness issue in IR mode global marker scans when pausing.
+- Fixed an issue where renaming a project could cause the software to freeze when reopening it.
+- Fixed incorrect CPU model detection on certain processors.
+- Fixed an issue where removing one sub-project from a project group could unintentionally cause other sub-projects to be removed or lose their alignment relationships.
+- Fixed various other known issues affecting user experience.
