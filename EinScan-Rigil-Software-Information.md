@@ -39,6 +39,16 @@ Release notes:
 - Fixed an issue in global marker alignment mode where new markers could sometimes not be added.
 - Fixed various other known issues affecting user experience.
 
+### 1.1.4-8
+
+Release notes:
+- 12/21/2025
+- Optimized storage size for projects with textures.
+- Improved data integrity in laser scanning mode.
+- Fixed an issue where the captcha image occasionally displayed with incorrect dimensions during passcode login.
+- Resolved a crash that sometimes occurred during global optimization in laser scanning mode.
+- Fixed various other known issues affecting user experience.
+
 ## EXScan Software Versions
 
 ### 1.0.4.13
@@ -99,4 +109,16 @@ Release notes:
 - Fixed an issue where renaming a project could cause the software to freeze when reopening it.
 - Fixed incorrect CPU model detection on certain processors.
 - Fixed an issue where removing one sub-project from a project group could unintentionally cause other sub-projects to be removed or lose their alignment relationships.
+- Fixed various other known issues affecting user experience.
+
+### 1.1.4.6
+
+Release notes:
+- 12/22/2025
+- Fixed an issue causing the software to hang at 50% loading progress when opening certain project types.
+- Resolved UI display anomalies when using multiple monitors.
+- Enhanced edge data integrity in infrared scanning mode.
+- Fixed an issue where newly added projects within a project group might display incorrect names.
+- Resolved an occasional problem where textures appeared black when opening textured projects.
+- Corrected an erroneous prompt about clearing frame points when importing device-side projects.
 - Fixed various other known issues affecting user experience.
