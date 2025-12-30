@@ -122,3 +122,11 @@ Release notes:
 - Resolved an occasional problem where textures appeared black when opening textured projects.
 - Corrected an erroneous prompt about clearing frame points when importing device-side projects.
 - Fixed various other known issues affecting user experience.
+
+### 1.1.4.10
+
+Release notes:
+- 12/30/2025
+- Fixed an issue where texture coloring failed when generating point clouds from textured laser scanning projects.
+- Fixed occasional stucking issues during laser scanning with feature alignment, improving overall scanning smoothness.
+- Fixed various other known issues affecting user experience.
