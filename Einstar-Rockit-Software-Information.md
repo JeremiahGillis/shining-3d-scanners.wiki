@@ -6,7 +6,7 @@ Released: 11/14/2025
 4. Resolved occasional crashes in point cloud generation after scanning mode switching.
 5. Addressed other issues affecting user experience.
 
-### Some Releases not tracked...
+Some Releases Missing...
 
 ### 1.0.7.8
 Released: 12/19/2025
