@@ -24,3 +24,11 @@ Released: 12/30/2025
 4. Resolved several display and interaction issues in the measurement interface.
 5. Fixed an issue where markers could not be edited in infrared global markers alignment mode.
 6. Fixed several other issues affecting user experience.
+
+### 1.0.8.5
+Released: 01/04/2026
+1. Fixed the issue of abnormal software proportion display on multiple screens.
+2. Improved the data integrity of model edges in IR scanning mode.
+3. Fixed the issue where the texture display button switch occasionally failed to work.
+4. Fixed the issue where the software could not start due to port conflicts with certain third-party software.
+5. Fixed several other issues affecting user experience.
