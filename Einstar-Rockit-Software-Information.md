@@ -32,3 +32,11 @@ Released: 01/04/2026
 3. Fixed the issue where the texture display button switch occasionally failed to work.
 4. Fixed the issue where the software could not start due to port conflicts with certain third-party software.
 5. Fixed several other issues affecting user experience.
+
+### 1.0.9.11
+Released: 01/20/2026
+1. Optimized the scanning frame rates for both laser scan mode with feature alignment and IR scan mode, significantly enhancing the scanning experience.
+2. Fixed an issue where calibration and scanning failed on certain computers.
+3. Fixed a rare crash when returning from EXModel Personal software.
+4. Fixed a crash that occurred when exporting files in .3mf format on some computers.
+5. Fixed several other issues affecting user experience.
