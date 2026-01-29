@@ -1,3 +1,5 @@
+## Windows
+
 ### 1.0.4.3
 Released: 11/14/2025
 1. Fixed occasional failures for markers optimization in laser mode.
@@ -40,3 +42,9 @@ Released: 01/20/2026
 3. Fixed a rare crash when returning from EXModel Personal software.
 4. Fixed a crash that occurred when exporting files in .3mf format on some computers.
 5. Fixed several other issues affecting user experience.
+
+## macOS
+
+### 1.0.0.15
+Released: 01/29/2026
+1. First Official Release of EXStar Hub for macOS.
