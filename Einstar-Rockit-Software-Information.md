@@ -48,3 +48,8 @@ Released: 01/20/2026
 ### 1.0.0.15
 Released: 01/29/2026
 1. First Official Release of EXStar Hub for macOS.
+
+### 1.0.0.16
+Released: 02/02/2026
+1. Fixed an issue where devices could not be connected wirelessly on certain computers.
+2. Added an offline user manual.
