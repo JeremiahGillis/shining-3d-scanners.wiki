@@ -38,6 +38,14 @@ Released: 12/21/2025
 4. Resolved a crash that sometimes occurred during global optimization in laser scanning mode.
 5. Fixed various other known issues affecting user experience.
 
+### 1.2.1-16
+Released: 2/5/2026
+1. Added standalone marker-free laser scanning.
+2. Introduced multi-project alignment functionality.
+3. Increased the number of effective cross blue laser lines for EinScan Rigil, from 19 + 19 lines to 25 + 25 lines.
+4. Optimized memory consumption during infrared multi-project mesh generation.
+5. Added Spanish language support.
+
 ## EXScan Software Versions
 
 ### 1.0.4.13
@@ -102,3 +110,11 @@ Released: 12/30/2025
 1. Fixed an issue where texture coloring failed when generating point clouds from textured laser scanning projects.
 2. Fixed occasional stucking issues during laser scanning with feature alignment, improving overall scanning smoothness.
 3. Fixed various other known issues affecting user experience.
+
+### 1.2.1.9
+Released: 2/5/2026
+1. Improved the scanning frame rate in laser scanning mode (including markers, global markers, and marker-free alignments), significantly enhancing scanning smoothness.
+2. Increased the number of effective cross blue laser lines for EinScan Rigil, from 19 + 19 lines to 25 + 25 lines. 
+3. Optimized memory consumption during infrared multi-project mesh generation.
+4. Fixed an occasional crash when exporting files in .3mf format.
+5. Added Spanish language support.
