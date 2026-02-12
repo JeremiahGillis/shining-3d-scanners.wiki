@@ -118,3 +118,7 @@ Released: 2/5/2026
 3. Optimized memory consumption during infrared multi-project mesh generation.
 4. Fixed an occasional crash when exporting files in .3mf format.
 5. Added Spanish language support.
+
+### 1.2.1.11
+Released: 2/10/2026
+1. Fixed some bugs.
