@@ -43,6 +43,17 @@ Released: 01/20/2026
 4. Fixed a crash that occurred when exporting files in .3mf format on some computers.
 5. Fixed several other issues affecting user experience.
 
+### 1.1.0.1.6
+Released: 03/16/2026
+1. Improve data integrity when scanning reflective objects in laser mode with marker alignment.
+2. Add in-software user feedback feature, allowing users to directly submit issues, feedback and suggestions within the EXStar Hub software.
+3. Add Spanish language support.
+4. Optimize RAM usage in the post-processing step for IR projects and enhance processing stability for large projects.
+5. Optimize scanning smoothness when using small point distance in laser Mode.
+6. Fix inaccurate data quality indicator display issues when using small point distance in laser Mode.
+7. Fix abnormal software operation on some computers caused by regional setting issues.
+8. Fix other issues that impact user experience.
+
 ## macOS
 
 ### 1.0.0.15
@@ -53,3 +64,13 @@ Released: 01/29/2026
 Released: 02/02/2026
 1. Fixed an issue where devices could not be connected wirelessly on certain computers.
 2. Added an offline user manual.
+
+### 1.1.0.5
+Released: 03/16/2026
+1. Improve data integrity when scanning reflective objects in laser mode with marker alignment.
+2. Add Spanish language support.
+3. Optimize RAM usage in the post-processing step for IR projects and enhance processing stability for large projects.
+4. Fix inaccurate data quality indicator display issues when using small point distance in laser Mode.
+5. Fix login abnormalities for Shining3d passports on some computers caused by permission issues.
+6. Fix software crash issues when disconnecting the scanner on some computers.
+7. Fix other issues that impact user experience.
