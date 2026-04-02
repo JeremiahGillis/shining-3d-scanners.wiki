@@ -46,6 +46,18 @@ Released: 2/5/2026
 4. Optimized memory consumption during infrared multi-project mesh generation.
 5. Added Spanish language support.
 
+### 1.3.0-9
+Released: 4/1/2026
+1. Architecture Upgrade: This release is designed to work exclusively with EXScan Rigil V1.3.0. Due to architecture upgrade and compatibility requirements, online update is unavailable for EXScan Rigil V1.3.0. Please download EXScan Rigil V1.3.0 from our official website.
+2. Performance: Improved scanning frame rate for smoother performance.
+3. IR Mode: Multi-project alignment by feature is supported in IR mode.
+4. Memory Optimization: Optimized memory consumption during mesh generation.
+5. Alignment Fixes: Resolved some issues related to multi-project alignment.
+6. Calibration: Optimized white balance calibration functionality.
+7. Stability: Fixed some mesh generation crashes for laser projects in specific scenarios.
+8. Connectivity: Added Wi-Fi connection via QR code scanning.
+9. Language: Added support for the French language.
+
 ## EXScan Software Versions
 
 ### 1.0.4.13
@@ -122,3 +134,12 @@ Released: 2/5/2026
 ### 1.2.1.11
 Released: 2/10/2026
 1. Fixed some bugs.
+
+### 1.3.0-15
+Released: 4/2/2026
+1. Added support for French language.
+2. Improved IR scanning frame rate.
+3. Optimized memory usage during point cloud generation.
+4. Enhanced scanning smoothness when using small point distance in laser mode.
+5. Improved edge quality of meshes for IR projects.
+6. Fixed several issues affecting user experience.
