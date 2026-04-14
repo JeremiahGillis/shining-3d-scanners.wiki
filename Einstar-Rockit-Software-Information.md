@@ -54,6 +54,17 @@ Released: 03/16/2026
 7. Fix abnormal software operation on some computers caused by regional setting issues.
 8. Fix other issues that impact user experience.
 
+### 1.1.1-8
+Released: 04/02/2026
+1. Added French language support.
+2. The one-year free EXModel license campaign has been discontinued.
+3. Automatic screen timeout is disabled while the software is running.
+4. Fixed several other issues affecting user experience.
+
+### 1.1.1-9
+Released: 04/14/2026
+1. Fixed several other issues affecting user experience.
+
 ## macOS
 
 ### 1.0.0.15
@@ -74,3 +85,16 @@ Released: 03/16/2026
 5. Fix login abnormalities for Shining3d passports on some computers caused by permission issues.
 6. Fix software crash issues when disconnecting the scanner on some computers.
 7. Fix other issues that impact user experience.
+
+### 1.1.1-3
+Released: 04/02/2026
+1. Added French language support.
+2. Automatic screen timeout is disabled while the software is running.
+3. Added an operating environment detection function.
+4. Added the cutting plane function.
+5. Improved the display effect of point clouds at small resolution.
+6. Fixed several other issues affecting user experience.
+
+### 1.1.1-4
+Released: 04/14/2026
+1. Fixed several other issues affecting user experience.
