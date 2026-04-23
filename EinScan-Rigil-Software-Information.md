@@ -145,5 +145,5 @@ Released: 4/2/2026
 6. Fixed several issues affecting user experience.
 
 ### 1.3.0-17
-Released: 4/22/2026
+Released: 4/14/2026
 1. The white balance calibration function has been optimized.
