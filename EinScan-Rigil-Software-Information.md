@@ -143,3 +143,7 @@ Released: 4/2/2026
 4. Enhanced scanning smoothness when using small point distance in laser mode.
 5. Improved edge quality of meshes for IR projects.
 6. Fixed several issues affecting user experience.
+
+### 1.3.0-17
+Released: 4/22/2026
+1. The white balance calibration function has been optimized.
