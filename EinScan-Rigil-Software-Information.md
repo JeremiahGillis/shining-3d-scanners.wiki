@@ -147,3 +147,10 @@ Released: 4/2/2026
 ### 1.3.0-17
 Released: 4/14/2026
 1. The white balance calibration function has been optimized.
+
+### 1.3.1-23
+Released: 5/29/2026
+1. Added Korean language support.
+2. Improved fluency when scanning highly reflective objects.
+3. Optimized texture mapping effect.
+4. Fixed various known issues affecting user experience.
