@@ -65,6 +65,17 @@ Released: 04/02/2026
 Released: 04/14/2026
 1. Fixed several other issues affecting user experience.
 
+### 1.1.2-12
+Released: 05/21/2026
+1. Optimize the fluency of laser marker scanning for black & reflective objects.
+2. Add Korean language.
+3. Fixed several other issues affecting user experience.
+
+### 1.1.2-24
+Released: 06/17/2026
+1. Optimized texture display performance.
+2. Fixed several experience-impairing issues.
+
 ## macOS
 
 ### 1.0.0.15
@@ -98,3 +109,15 @@ Released: 04/02/2026
 ### 1.1.1-4
 Released: 04/14/2026
 1. Fixed several other issues affecting user experience.
+
+### 1.1.2-12
+Released: 05/21/2026
+1. Optimize the fluency of laser marker scanning for black &amp; reflective objects.
+2. Add Korean language.
+3. Add a "Feedback" function in the bottom-left corner of homepage.
+4. Fixed several other issues affecting user experience.
+
+### 1.1.2-19
+Released: 06/17/2026
+1. Optimized texture display performance.
+2. Fixed several experience-impairing issues.
