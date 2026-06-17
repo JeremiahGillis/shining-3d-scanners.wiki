@@ -58,6 +58,18 @@ Released: 4/1/2026
 8. Connectivity: Added Wi-Fi connection via QR code scanning.
 9. Language: Added support for the French language.
 
+### 1.3.1-19
+Released: 5/28/2026
+1. New feature: Support for view zoom during scanning.
+2. Added Korean language support.
+3. Optimized texture mapping effect.
+4. Fixed an occasional issue where edits made while paused in laser scan mode did not take effect after resuming scanning.
+5.Fixed a crash that occurred when tapping the Finish button after editing point clouds.
+6. Improved fluency when scanning highly reflective objects.
+7. Fixed various known issues affecting user experience.
+
+# Windows
+
 ## EXScan Software Versions
 
 ### 1.0.4.13
@@ -154,3 +166,11 @@ Released: 5/29/2026
 2. Improved fluency when scanning highly reflective objects.
 3. Optimized texture mapping effect.
 4. Fixed various known issues affecting user experience.
+
+# macOS
+
+## EXScan Software Versions
+
+### 1.3.1-10
+Released: 06/17/2026
+1. First Official Release of EXScan Rigil Desktop for Mac.
