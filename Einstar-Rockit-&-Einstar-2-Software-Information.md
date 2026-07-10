@@ -76,6 +76,11 @@ Released: 06/17/2026
 1. Optimized texture display performance.
 2. Fixed several experience-impairing issues.
 
+### 1.1.3-8
+Released: 07/07/2026
+1. Optimize and reduce the file size of project which including texture data.
+2. Fixed several experience-impairing issues.
+
 ## macOS
 
 ### 1.0.0.15
@@ -120,4 +125,9 @@ Released: 05/21/2026
 ### 1.1.2-19
 Released: 06/17/2026
 1. Optimized texture display performance.
+2. Fixed several experience-impairing issues.
+
+### 1.1.3-8
+Released: 07/07/2026
+1. Optimize and reduce the file size of project which including texture data.
 2. Fixed several experience-impairing issues.
