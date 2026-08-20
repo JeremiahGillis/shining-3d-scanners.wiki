@@ -192,3 +192,8 @@ Released: 07/6/2026
 1. Added a new mode that supports hybrid aligning of feature and marker in laser scan.
 2. Upgraded unique Tracking Navigator for feature alignment mode in both Laser and IR mode.
 3. Fixed some issues that were affecting the experience.
+
+### 1.3.2-9
+Released: 07/20/2026
+1. Optimized the full-screen experience.
+2. Fixed some issues that were affecting the experience.
