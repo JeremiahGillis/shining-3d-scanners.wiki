@@ -74,6 +74,12 @@ Released: 7/6/2026
 2. Upgraded unique Tracking Navigator for feature alignment mode in both Laser and IR mode.
 3. Fixed some issues that were affecting the experience.
 
+### 1.4.0-43
+Released: 8/21/2026
+1. IR scan supports hybrid alignment of textures and markers.
+2. Added Polish language support.
+3. Fixed several issues affecting user experience.
+
 # Windows
 
 ## EXScan Software Versions
@@ -179,21 +185,39 @@ Released: 7/6/2026
 2. Upgraded unique Tracking Navigator for feature alignment mode in both Laser and IR mode.
 3. Fixed some issues that were affecting the experience.
 
+### 1.4.0-37
+Released: 8/21/2026
+1. Added IR and laser texture scanning.
+2. Marker-free laser scanning upgraded with texture-assisted alignment.
+3. Added issue feedback function.
+4. Supports saving data in LAS format.
+5. Added Polish language support.
+6. Fixed several issues affecting user experience.
+
 # macOS
 
 ## EXScan Software Versions
 
 ### 1.3.1-10
-Released: 06/17/2026
+Released: 6/17/2026
 1. First Official Release of EXScan Rigil Desktop for Mac.
 
 ### 1.3.2-5
-Released: 07/6/2026
+Released: 7/6/2026
 1. Added a new mode that supports hybrid aligning of feature and marker in laser scan.
 2. Upgraded unique Tracking Navigator for feature alignment mode in both Laser and IR mode.
 3. Fixed some issues that were affecting the experience.
 
 ### 1.3.2-9
-Released: 07/20/2026
+Released: 7/20/2026
 1. Optimized the full-screen experience.
 2. Fixed some issues that were affecting the experience.
+
+### 1.4.0-23
+Released: 8/21/2026
+1. Added IR and laser texture scanning.
+2. Marker-free laser scanning upgraded with texture-assisted alignment.
+3. Added issue feedback function.
+4. Supports saving data in LAS format.
+5. Added Polish language support.
+6. Fixed several issues affecting user experience.
