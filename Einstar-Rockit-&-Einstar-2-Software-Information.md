@@ -85,6 +85,24 @@ Released: 07/07/2026
 Released: 08/20/2026
 1. Fixed several experience-impairing issues.
 
+### 2.0.0-44
+Released: 10/28/2026
+1. Real-time AI segmentation is now available for IR scanning.
+2. Now you can generate 3DGS models directly in the cloud.
+3. Hybrid alignment is here: combine laser features and markers.
+4. Wireless calibration is now available.
+5. Smoother scanning! We boosted the frame rate for wireless IR and wireless laser feature scanning.
+6. Your meshes will be preserved after processing.
+7. Imported PLY files can now show texture colors.
+8. Added Polish language support.
+9. Support importing your projects straight from EXStar Mobile.
+10. Optimized the onboarding guides.
+11. Various user experience bugs have been fixed.
+
+### 2.0.0-45
+Released: 11/03/2026
+1. Fixed several bugs affecting the user experience.
+
 ## macOS
 
 ### 1.0.0.15
@@ -139,3 +157,20 @@ Released: 07/07/2026
 ### 1.1.3-10
 Released: 08/20/2026
 1. Fixed several experience-impairing issues.
+
+### 2.0.0-16
+Released: 10/28/2026
+1. Now you can generate 3DGS models directly in the cloud.
+2. Hybrid alignment is here: combine laser features and markers.
+3. Wireless calibration is now available.
+4. Smoother scanning! We boosted the frame rate for wireless IR and wireless laser feature scanning.
+5. Your meshes will be preserved after processing.
+6. Imported PLY files can now show texture colors.
+7. Added Polish language support.
+8. Support importing your projects straight from EXStar Mobile.
+9. Optimized the onboarding guides.
+10. Various user experience bugs have been fixed.
+
+### 2.0.0-17
+Released: 11/03/2026
+1. Fixed several bugs affecting the user experience.
