@@ -103,6 +103,13 @@ Released: 10/28/2026
 Released: 11/03/2026
 1. Fixed several bugs affecting the user experience.
 
+### 2.1.0-10
+Released: 11/12/2026
+1. Added compatibility for the newly launched EINSTAR EZ GO scanner.
+2. Optimized the calibration interaction experience.
+3. Improved file transfer speed from mobile devices.
+4. Fixed several bugs affecting the user experience.
+
 ## macOS
 
 ### 1.0.0.15
@@ -174,3 +181,10 @@ Released: 10/28/2026
 ### 2.0.0-17
 Released: 11/03/2026
 1. Fixed several bugs affecting the user experience.
+
+### 2.1.0-11
+Released: 11/12/2026
+1. Added compatibility for the newly launched EINSTAR EZ GO scanner.
+2. Optimized the calibration interaction experience.
+3. Improved file transfer speed from mobile devices.
+4. Fixed several bugs affecting the user experience.
