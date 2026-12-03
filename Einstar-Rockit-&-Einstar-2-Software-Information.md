@@ -110,6 +110,12 @@ Released: 11/12/2026
 3. Improved file transfer speed from mobile devices.
 4. Fixed several bugs affecting the user experience.
 
+### 2.1.0-14
+Released: 11/26/2026
+1. Fixed an issue where scan projects could fail to transfer over a wired connection from EXStar Mobile on iOS to EXStar Hub.
+2. Fixed an issue where the software occasionally crashes during point cloud generation in laser mode.
+3. Fixed several bugs affecting the user experience.
+
 ## macOS
 
 ### 1.0.0.15
@@ -188,3 +194,9 @@ Released: 11/12/2026
 2. Optimized the calibration interaction experience.
 3. Improved file transfer speed from mobile devices.
 4. Fixed several bugs affecting the user experience.
+
+### 2.1.0-13
+Released: 11/26/2026
+1. Fixed an issue where scan projects could fail to transfer over a wired connection from EXStar Mobile on iOS to EXStar Hub.
+2. Fixed an issue where the software occasionally crashes during point cloud generation in laser mode.
+3. Fixed several bugs affecting the user experience.
